@@ -6,7 +6,7 @@ Your job is to make space and get kills. Don't overcomplicate it. You need your 
 
 # **Attack**
 
-## **Defaulting**
+## **[Defaulting](../1. Protocols/Attack/1. Defaulting.md)**
 
 When defaulting, fight for neutral space and get an opening pick without dying for nothing.
 
@@ -16,7 +16,7 @@ When defaulting, fight for neutral space and get an opening pick without dying f
 
 * **Hold the Line**: Once you take space, stay there. Making them worry about you stops them from flanking and locks them in place.
 
-## **Site Executions**
+## **[Site Executions](../1. Protocols/Attack/2. Site Executions.md)**
 
 When the IGL calls the hit, you go first. Period. Your job is to make them shoot at you so your team can trade.
 

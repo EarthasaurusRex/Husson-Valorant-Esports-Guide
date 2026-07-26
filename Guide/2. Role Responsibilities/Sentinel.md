@@ -6,7 +6,7 @@ You lock down the map. Your job is to secure space, block off flanks, and anchor
 
 # **Attack**
 
-## **Defaulting**
+## **[Defaulting](../1. Protocols/Attack/1. Defaulting.md)**
 
 When defaulting, you are our insurance policy. Make sure nobody shoots us in the back.
 
@@ -14,7 +14,7 @@ When defaulting, you are our insurance policy. Make sure nobody shoots us in the
 * **The Lurk Role:** Since your util works passively, you should be lurking. Sit quietly on the other side of the map. If they over-rotate, you just walk onto an empty site and win us the round.  
 * **Patience is Key:** Stop pushing like an idiot. If you die early, your traps turn off, and we get flanked. Stay alive.
 
-## **Site Executions**
+## **[Site Executions](../1. Protocols/Attack/2. Site Executions.md)**
 
 When we hit a site, you bring up the rear. Don't try to go in first.
 

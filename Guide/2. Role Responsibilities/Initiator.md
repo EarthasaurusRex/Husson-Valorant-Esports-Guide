@@ -6,7 +6,7 @@ Your job is to get information. If you don't, your Duelist dies. Use your utilit
 
 # **Attack**
 
-## **Defaulting**
+## **[Defaulting](../1. Protocols/Attack/1. Defaulting.md)**
 
 When defaulting, find out where the defenders are and tell the team where it's safe to move.
 
@@ -14,7 +14,7 @@ When defaulting, find out where the defenders are and tell the team where it's s
 * **Utility Conservation:** Stop blowing your one-time util on nothing. Keep your flashes and shocks for the actual site hit unless you're setting up a specific early kill.  
 * **Buddy System:** Do not walk around by yourself. Grab a Duelist. You flash or dart, they swing and shoot. That's the formula.
 
-## **Site Executions**
+## **[Site Executions](../1. Protocols/Attack/2. Site Executions.md)**
 
 When we hit a site, you set the stage. Your utility is what breaks them.
 

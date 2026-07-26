@@ -6,7 +6,7 @@ Attacking or defending, the Controller's primary job is to block sightlines in a
 
 # **Attack**
 
-## **Defaulting**
+## **[Defaulting](../1. Protocols/Attack/1. Defaulting.md)**
 
 When defaulting, your job as a Controller is very simple: Create questions for the defenders and give your teammates safe passage by blocking holds and crossfires.
 
@@ -14,7 +14,7 @@ When defaulting, your job as a Controller is very simple: Create questions for t
 
 * **Become the Lurker**: Because you're in control of creating lurk timings, it often makes sense that the Controller will take advantage of these timings. However, if you're the primary Controller, you need to be extra careful when lurking as dying can mean leaving your teammates without smokes.
 
-## **Site Executions**
+## **[Site Executions](../1. Protocols/Attack/2. Site Executions.md)**
 
 Your job when executing a site is to make it difficult for the defenders to flood onto site. The best way is to smoke the chokepoints the defenders can retake from, creating crossfires for your entire team.
 

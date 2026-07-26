@@ -20,8 +20,8 @@ Our playbook is structured into several key areas:
 
 - **1. Protocols**: Standard operating procedures for round scenarios, separated by Attack and Defense (Defaulting, Executions, Post-Plant, Retakes, Economy).
 - **2. Role Responsibilities**: Defined playstyles, positioning expectations, and utility usage for Controllers, Duelists, Initiators, and Sentinels.
-- **3. Coaching**: Tools for coaches and IGLs, including VOD review frameworks and calling guides.
-- **4. External Resources**: Links, VOD analysis, and professional communications references.
+- **(WIP) Coaching**: Tools for coaches and IGLs, including VOD review frameworks and calling guides.
+- **(WIP) External Resources**: Links, VOD analysis, and professional communications references.
 - **(WIP) Codewords**: Fast audio triggers and situational shorthands.
 
 ---

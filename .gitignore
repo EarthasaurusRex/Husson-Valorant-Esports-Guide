@@ -1,0 +1,13 @@
+# MkDocs output
+site/
+.site/
+
+# Python caching
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Obsidian settings (optional, but good practice to keep out of version control if you have personal settings)
+.obsidian/workspace.json
+.obsidian/workspace

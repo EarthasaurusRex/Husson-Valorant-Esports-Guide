@@ -1,0 +1,8 @@
+# Add any specific team names, player names, or unique terminology here.
+# This text will be fed to the AI to help it understand your speech better!
+
+Example Teams:
+NRG: s0m, FNS, crashies, Victor, ardiis, ethan, demon1
+LOUD: aspas, Less, saadhak, cauanzin, tuyz, qck
+Sentinels: TenZ, zekken, johnqt, Sacy, pANcada, Zellsis
+FNATIC: Boaster, Derke, Alfajer, Leo, Chronicle

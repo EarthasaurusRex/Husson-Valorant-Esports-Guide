@@ -1,0 +1,368 @@
+
+# FNC vs TL Notes
+**Date:** 2026-07-24 14:26:16
+
+- **[14:26:25]**:  Hello, hello, hello.
+- **[14:26:43]**:  Frenzy, Ghost, Sheriff, Frenzy.
+- **[14:26:47]**:  Team Liquid, its first map, Summit.
+- **[14:26:56]**:  It is currently 0-2 for Fnatic. Fnatic are on defense, Team Liquid are on defense.
+- **[14:26:57]**:  Attack.
+- **[14:27:00]**:  Team Liquid killed Kayak.
+- **[14:27:06]**:  I don't know what that is, but the mid door.
+- **[14:27:13]**:  Team Liquid went A, Crashies got 2, and then got traded.
+- **[14:27:16]**:  It's a 3v2 for Team Liquid.
+- **[14:27:24]**:  Cloud killed Kicks, so it's a 2v2.
+- **[14:27:44]**:  Nats kills Alfajer, but then Cloud kills trexx. 1v1.
+- **[14:27:49]**:  Nets wins the 1v1.
+- **[14:27:51]**:  3-0 for Team Liquid.
+- **[14:28:18]**:  Thanks for watching!
+- **[14:28:22]**:  Oh, right, Agents, um...
+- **[14:28:27]**:  Kammo on Phoenix, purp0 on Jett.
+- **[14:28:30]**:  nAts on Viper, Kicks on Omen.
+- **[14:28:33]**:  Trexx on Sova.
+- **[14:28:36]**:  Cloud on Sage.
+- **[14:28:38]**:  Kayak on net.
+- **[14:28:39]**:  Neon.
+- **[14:28:42]**:  Booster on Astra.
+- **[14:28:44]**:  Alfajer on...
+- **[14:28:46]**:  Chamber.
+- **[14:28:48]**:  Crashies on Fade.
+- **[14:28:57]**:  Team Liquid started with Nats towards B with the Lurkwall and the rest towards A.
+- **[14:29:00]**:  Team Liquid got one pick A.
+- **[14:29:04]**:  Walk back towards mid.
+- **[14:29:09]**:  Crashies gets one.
+- **[14:29:14]**:  Walks away then kills Alfajer.
+- **[14:29:18]**:  All of Team Liquid group up towards B main.
+- **[14:29:21]**:  Which is four of them.
+- **[14:29:25]**:  There's no one on B?
+- **[14:29:28]**:  So they get sick for free.
+- **[14:29:39]**:  They get bombed down.
+- **[14:29:54]**:  Phonetics start the retake on with pistols.
+- **[14:30:03]**:  Cloud dies, and Booster dies, and Crashies is saving a Vandal he picked up.
+- **[14:30:17]**:  Crashies, kills, nAts, and then dies to kamo.
+- **[14:30:20]**:  4-0 for Team Liquid.
+- **[14:30:47]**:  All right, same Lurk, Wall, and B.
+- **[14:30:50]**:  Phoenix starting...
+- **[14:30:52]**:  B main, Omen, and...
+- **[14:30:54]**:  Sova starting.
+- **[14:30:59]**:  Mid with Jett and...
+- **[14:31:01]**:  Viper as well.
+- **[14:31:04]**:  Sova going backwards being made with Phoenix.
+- **[14:31:09]**:  They get Chamber to TP off the aggressive line.
+- **[14:31:12]**:  To be split with Jett, Omen,
+- **[14:31:14]**:  Viper going B-Link.
+- **[14:31:18]**:  Phoenix ults B main.
+- **[14:31:23]**:  Uh, then dies immediately.
+- **[14:31:27]**:  Fnatic get three onto B site.
+- **[14:31:34]**:  Nats rotates back towards...
+- **[14:31:37]**:  Mid to A-Link.
+- **[14:31:44]**:  Fnatic are worried about a lurk through Trophy.
+- **[14:31:48]**:  Phoenix and Sova still be main, Jett and Omen still be link.
+- **[14:31:51]**:  Not selected in the A-Link.
+- **[14:31:54]**:  Booster lurked in two.
+- **[14:31:56]**:  Attack or Spawn?
+- **[14:32:02]**:  Fanatics still have 3B. Alfajer kills...
+- **[14:32:07]**:  Alfajer kills Jett at B-Link from site.
+- **[14:32:12]**:  Then, trexx kills the Attack or Spawn Lurker.
+- **[14:32:16]**:  nAts kills one, his lurk.
+- **[14:32:18]**:  Your cave.
+- **[14:32:25]**:  So now it's a 4v3. Kamo is still mid while the rest of Team Liquid rotated to A.
+- **[14:32:29]**:  Crashies, Dies, Mid, 2, Kamos, Lurk.
+- **[14:32:34]**:  Kicks kills Alpha, A-Link.
+- **[14:32:40]**:  Then Kicks kills Cloud.
+- **[14:32:42]**:  Uh...
+- **[14:32:44]**:  Nears CT.
+- **[14:32:50]**:  PEG trades, but it's a 3v1 for Team Liquid.
+- **[14:32:53]**:  Team Liquid used Viper ult for...
+- **[14:32:56]**:  Cave after punching the bum.
+- **[14:33:00]**:  It's gonna be a 5-0.
+- **[14:33:02]**:  For Team Liquid.
+- **[14:34:30]**:  Fnatic timed out.
+- **[14:34:33]**:  Oh, that's Hull.
+- **[14:34:59]**:  Uh, Team Liquid start 5 stack towards B main.
+- **[14:35:07]**:  Fnatic are...
+- **[14:35:09]**:  Doing a 1-3-1.
+- **[14:35:11]**:  Team Liquid just pop.
+- **[14:35:13]**:  Out onto site.
+- **[14:35:17]**:  Fnatic at 3 rotated onto B.
+- **[14:35:47]**:  Uhhhhhhh...
+- **[14:35:49]**:  Fnatic kill 1, while Team Liquid kill 3.
+- **[14:35:51]**:  4v2 for Liquid.
+- **[14:35:54]**:  Alpha kills one while lurking into B main.
+- **[14:35:56]**:  Killsnets.
+- **[14:35:58]**:  Kills another on site from B main.
+- **[14:36:00]**:  Cloud dies.
+- **[14:36:03]**:  Uh, CT.
+- **[14:36:05]**:  They camo.
+- **[14:36:07]**:  Alpha kills both on sight.
+- **[14:36:09]**:  Clutches.
+- **[14:36:11]**:  Now it's 5-1.
+- **[14:36:40]**:  Team Liquid, once again, start with 5 towards B, same way, per default wall.
+- **[14:36:44]**:  They're just pop executing with Silver Dart and Omen alts.
+- **[14:36:51]**:  Fnatic are fast rotating, they kill the Omen ult.
+- **[14:36:54]**:  Crashies, Dyes, Vex, Sight, Unbee.
+- **[14:36:57]**:  So 4v4, they plant the bomb.
+- **[14:37:01]**:  Ooh, Camo peeks gym and immediately one-taps Kayak.
+- **[14:37:04]**:  4v3
+- **[14:37:19]**:  Booster stuns Hut and kills one.
+- **[14:37:26]**:  So now it's a 3v3 but purp0 kills Alpha getting into the site. 3v2.
+- **[14:37:32]**:  Cloud with some nAts and dies. 3v1. Booster gets caught reloading.
+- **[14:37:35]**:  3v0 Team Liquid.
+- **[14:37:37]**:  Up 6-1.
+- **[14:38:02]**:  Fnatic are on a full save, nAts.
+- **[14:38:07]**:  Starting B Lobby, while the rest of Team Liquid start A Lobby towards A Main.
+- **[14:38:15]**:  Alpha, Pops, Chamber, Ult, Cloud, Here's a Drone, and Slow, Orbs, A, Main.
+- **[14:38:26]**:  Team Liquid are at kamo, ults, Phoenix ults, A. Purpo dashes onto A site.
+- **[14:38:29]**:  Kayak, Counter, Neon, Alts.
+- **[14:38:36]**:  That dies and doesn't get traded. 5v4 for Team Liquid.
+- **[14:38:41]**:  Ooh.
+- **[14:38:45]**:  Alpha gets one wall, Blind,
+- **[14:38:47]**:  Cloud kills one of the...
+- **[14:38:49]**:  Traded, it's a 3v3.
+- **[14:39:03]**:  Ooh, and then the trades don't go Fnatic's way. It's 2v0, Team Liquid up 7-1, and they plant the bomb.
+- **[14:39:14]**:  And that's kind of just slow rotated through spawn.
+- **[14:39:16]**:  No lurk.
+- **[14:39:34]**:  Uh, Sova, Jett, starting B main.
+- **[14:39:42]**:  nAts starting tiles. Phoenix started top mid and fast walked down. Omen started outside A main.
+- **[14:39:45]**:  Oh, Viper, Wolfram, Nats.
+- **[14:39:51]**:  Jett and Sova aggroed B and Sova went back.
+- **[14:39:53]**:  Mid.
+- **[14:39:55]**:  Phoenix and...
+- **[14:40:12]**:  Viper...
+- **[14:40:14]**:  Walking Up, B, Link.
+- **[14:40:16]**:  Kayak holding, kills Phoenix and then gets traded by Nats.
+- **[14:40:19]**:  going back be made with Jett.
+- **[14:40:21]**:  purp0, dies, be main.
+- **[14:40:23]**:  From Boaster.
+- **[14:40:25]**:  Omen is still a lobby.
+- **[14:40:27]**:  Holding a Main.
+- **[14:40:29]**:  nAts falling back from B-Link.
+- **[14:40:32]**:  Uh, and to A-Link, trexx falling back from...
+- **[14:40:37]**:  Main into Mid, regrouping with Nats into A-Link. Omen starts pushing up A-Main.
+- **[14:40:41]**:  Alpha has a Chamber TP on top of...
+- **[14:40:43]**:  Garden boxes.
+- **[14:40:48]**:  nAts breaks the Chamber TP in A-Link.
+- **[14:40:54]**:  And then kills... Alpha kills Kicks, Aimee, and...
+- **[14:40:56]**:  Alpha gets traded from...
+- **[14:41:01]**:  Cloud...
+- **[14:41:04]**:  Rotated to A-Link and kills nAts.
+- **[14:41:07]**:  Trexx kills Booster on site.
+- **[14:41:09]**:  Uh, but...
+- **[14:41:12]**:  Died trying to plant because there was no time.
+- **[14:41:17]**:  Uh, Fnatic 1, 2 Left Alive.
+- **[14:41:20]**:  7v... er, 7v2.
+- **[14:41:30]**:  7-2-2.
+- **[14:41:36]**:  7-2.
+- **[14:41:42]**:  Alright, Nats starting at B-Lobby again.
+- **[14:41:46]**:  With the Viper roll towards A, Omen and...
+- **[14:41:49]**:  Kicks and trexx starting towards a main.
+- **[14:42:01]**:  While nAts, kamo, and purp0 start mid, they walk up, Alfa kills one from A-link and TP's away, kamo starts walking up A-link.
+- **[14:42:04]**:  repushes A-link, kills kamo, uh...
+- **[14:42:11]**:  Pushed out of the mid-bottom smoke and dies.
+- **[14:42:15]**:  Kicks lurked on the...
+- **[14:42:18]**:  Killed 2.
+- **[14:42:19]**:  Um...
+- **[14:42:29]**:  Cloud went back mid and resed someone. Nats is still chilling top mid and killed two.
+- **[14:42:34]**:  Mid. Now it's a 3v1 for Team Liquid, but Kayak is too low and probably gonna save.
+- **[14:42:50]**:  Uh, yeah, seven, er, I mean...
+- **[14:42:54]**:  Team Liquid up 8-2.
+- **[14:43:18]**:  I think what happened was Kicks...
+- **[14:43:21]**:  Used the, um...
+- **[14:43:25]**:  Viper wall that Nats... put down.
+- **[14:43:51]**:  Team Liquid start all five towards A with a Viper roll.
+- **[14:43:53]**:  Captions by GetTranscribed.com
+- **[14:43:55]**:  Lurk wall and A.
+- **[14:43:57]**:  Uh, they're just...
+- **[14:44:02]**:  Balling forward, Fnatic kills purp0, or Fnatic, Kayak kills purp0, but...
+- **[14:44:04]**:  Trexx trades.
+- **[14:44:11]**:  Kamo gets orb and phoenix ults but then immediately
+- **[14:44:14]**:  It's still a 4v4.
+- **[14:44:17]**:  Team Liquid are walking.
+- **[14:44:19]**:  UpGuardian.
+- **[14:44:23]**:  Uh, it's now a 1v3.
+- **[14:44:25]**:  For Team Liquid, kamo.
+- **[14:44:52]**:  Camo, fast, rotated to...
+- **[14:44:57]**:  All Fnatic were still towards A.
+- **[14:44:59]**:  Gets the plant down and...
+- **[14:45:01]**:  Shoots the door to close.
+- **[14:45:07]**:  Holds the pixel angle for Jim.
+- **[14:45:09]**:  Fnatic.
+- **[14:45:13]**:  Cloud, Boaster, and Alfajer regroup D-Link.
+- **[14:45:16]**:  They start walking out, they spot kamo.
+- **[14:45:20]**:  And they... and Alpha kills Camo.
+- **[14:45:24]**:  8-3 for Team Liquid.
+- **[14:46:04]**:  Um...
+- **[14:46:10]**:  Viper wall towards B now, Nats starting B main.
+- **[14:46:16]**:  Purpo, Kamo, starting tiles, Nats, Dyes, V-Main, trexx, and Omens.
+- **[14:46:21]**:  It kicks, starting A main, kicks, pushed up A main, then dies.
+- **[14:46:23]**:  3v5 for Team Liquid.
+- **[14:46:26]**:  Walked down...
+- **[14:46:29]**:  Mid and into mid window.
+- **[14:46:36]**:  Purpo, A-Link with attack up.
+- **[14:46:42]**:  Trexx going back tiles.
+- **[14:46:54]**:  purp0, also going back, tiles, kamo has lurked all the way in
+- **[14:46:56]**:  Gym, then Heaven, then Drop.
+- **[14:47:01]**:  And then Kamo's looking at Alfajer and waiting for...
+- **[14:47:03]**:  Uh...
+- **[14:47:06]**:  purp0 and trexx again to be main.
+- **[14:47:12]**:  Kills, Alpha, now it's a 3v4.
+- **[14:47:15]**:  For Team Liquid, kamo,
+- **[14:47:18]**:  Peaks, Jim, and Dyes.
+- **[14:47:21]**:  2v4 for Team Liquid.
+- **[14:47:29]**:  Crashies, Fade, Ult, Sight, trexx gets pick, gym.
+- **[14:47:31]**:  Then gets traded.
+- **[14:47:37]**:  The Astral Wall, purp0 has to 1v3 with an AWP through an Astral Wall.
+- **[14:47:42]**:  Uh, yeah, Fnatic just defused.
+- **[14:48:01]**:  So now it's 8-4.
+- **[14:49:58]**:  Team swap side, now Fnatic starts attack, so I will be focusing on them. Alpha starts...
+- **[14:50:02]**:  B Lobby with a trip towards B main.
+- **[14:50:04]**:  A TP to get out of tiles.
+- **[14:50:08]**:  Crashies and Kayak walk up a main.
+- **[14:50:13]**:  Booster regroups with Alpha.
+- **[14:50:19]**:  Alpha peeks mid and then gets one-tapped by kamo who walked out A-link.
+- **[14:50:22]**:  Crashies and Kayak.
+- **[14:50:24]**:  Walkout A-Main.
+- **[14:50:27]**:  Kayak gets picked.
+- **[14:50:29]**:  Poster walks.
+- **[14:50:31]**:  Ascent to mid, Kayak.
+- **[14:50:33]**:  Going from A lobby to mid top.
+- **[14:50:35]**:  To join them...
+- **[14:50:41]**:  Crashies has walked up to Guardian but is just holding for a push from A-Link.
+- **[14:50:46]**:  Cloud peeks, A-link, spots, kamo, crashies, tries to take a timing.
+- **[14:50:50]**:  Upgarden to A-Link, gets one-tapped.
+- **[14:50:56]**:  2v5 for Fnatic. Cloud and Booster are together.
+- **[14:50:58]**:  Top mid.
+- **[14:51:06]**:  They both walked back to A main.
+- **[14:51:11]**:  Team Liquid have three A-Link and they walk out into A-Garden reading.
+- **[14:51:18]**:  Aim and rotate, trexx gets a random lucky headshot through a smoke on the cloud and then...
+- **[14:51:20]**:  Kicks, Kills, Boaster.
+- **[14:51:23]**:  Lawless pistol round for Team Liquid.
+- **[14:51:52]**:  Uhh...
+- **[14:51:54]**:  9-4.
+- **[14:51:56]**:  For Team Liquid.
+- **[14:52:02]**:  Uh, Fnatic have just all five B main. They're slow walking,
+- **[14:52:04]**:  Alpha has a TP.
+- **[14:52:07]**:  To get out of B main quickly.
+- **[14:52:09]**:  Uh, they just try PQ-B-Heaven?
+- **[14:52:11]**:  purp0 kills Kayak.
+- **[14:52:15]**:  Uh, with the fast lane coming out on the site.
+- **[14:52:20]**:  I don't even know how Cloud died just walking out on the site, I guess.
+- **[14:52:25]**:  Crashies and boosters, quick rotate to tiles.
+- **[14:52:29]**:  To pick mid, Alpha is staying in.
+- **[14:52:31]**: Main.
+- **[14:52:47]**:  Boaster and Crashies both die B-Link and then Alpha dies B-Main.
+- **[14:52:55]**:  Uh... Team Liquid... Flawlessly win again.
+- **[14:52:59]**:  10-4 for Team Liquid.
+- **[14:53:22]**:  Crashies, Kayak...
+- **[14:53:29]**:  Cloud start, B main, Alpha and Booster start mid-top.
+- **[14:53:33]**:  Alpha peeked from top mid but got spammed through a smoke.
+- **[14:53:37]**:  Uh, the B main player is...
+- **[14:53:39]**:  Walk back towards tiles.
+- **[14:53:48]**:  Kicks, Kills, Kayak, and Crashies from an off-angle, an A-link.
+- **[14:53:55]**:  2v4 for Fnatic because Kicks got traded by Cloud.
+- **[14:53:59]**:  A booster lurked up a link.
+- **[14:54:02]**:  trexx had the biggest
+- **[14:54:04]**:  Jump peak I've ever seen.
+- **[14:54:10]**:  Booster tries to make a play on AA but dies, 1v4, 4v4.
+- **[14:54:26]**:  Cloud lurks into A-Link but gets spotted by kamo.
+- **[14:54:45]**:  Cloud tries to walk.
+- **[14:54:52]**:  Uh, from Halls, but trexx was holding it for like a million years, so he dies.
+- **[14:54:55]**:  Team Liquid 11-4.
+- **[14:55:15]**:  Fnatic on a f-
+- **[14:55:17]**:  Full Save.
+- **[14:55:22]**:  Crashies towards B with a team trip towards B main as well.
+- **[14:55:31]**:  Cloud, Kayak, and Boaster starting A main. Yeah, Alpha starting top mid with TP.
+- **[14:55:34]**:  Uh, the A main players get one kill.
+- **[14:55:39]**:  Purpo pushes B main and kills crashies.
+- **[14:55:41]**:  Alpha has lurt...
+- **[14:55:43]**:  Up a link.
+- **[14:55:45]**:  Kayak.
+- **[14:55:48]**:  Slides on the site and kills kamo.
+- **[14:55:56]**:  Boaster and Kayak are on site. Cloud is guarding. Wall is off A-Link, but nAts is on top of the wall.
+- **[14:55:58]**:  Trexx kills Kayak on C.
+- **[14:56:05]**:  Booster is alone on site with Spike. Alpha is trying to fastflirk up AA link, but he's walled off.
+- **[14:56:15]**:  Nets kills Boaster on sight.
+- **[14:56:33]**:  Uhhhh...
+- **[14:56:35]**:  Alphawiffs and...
+- **[14:56:37]**:  Dice.
+- **[14:56:39]**:  Team Liquid up 12-4.
+- **[14:57:10]**:  Timeout.
+- **[14:57:17]**:  Timeout for Fnatic.
+- **[14:57:50]**:  Uh, Chamber, Trip, B-Main, Crashies, Starts, B-Main.
+- **[14:57:52]**:  Cloud has spiked starting tiles.
+- **[14:57:54]**:  Alfajer starts.
+- **[14:57:58]**:  Top, Mid, Kayak and Boosters, Starts.
+- **[14:58:00]**:  Uh...
+- **[14:58:04]**:  A lobby holding a main. Crashies, Parallels.
+- **[14:58:06]**:  B-Main.
+- **[14:58:08]**:  Clears all of it.
+- **[14:58:15]**:  Crashies fast rotates back to...
+- **[14:58:19]**:  A main with Boaster and Kayak.
+- **[14:58:22]**:  Alpha is just holding all of mid.
+- **[14:58:25]**:  Clouds, Dulles, Spike, Tiles.
+- **[14:58:28]**:  Crashies, Prowlers, A-Main.
+- **[14:58:30]**:  And it gets broken.
+- **[14:58:39]**:  Alpha lurks up mid a bit. Crashies goes back mid with Alpha.
+- **[14:58:42]**:  Boaster is still a main, Kayak also goes.
+- **[14:58:44]**:  Mid.
+- **[14:58:46]**:  Cloud also goes mid there.
+- **[14:58:48]**:  Four Fnatic players.
+- **[14:58:57]**:  Three peak B-Links, bot, Nats. Crashies is holding B-Link.
+- **[14:59:01]**:  With Kayak now, Alpha and Cloud go A-Link.
+- **[14:59:03]**:  Booster is still a...
+- **[14:59:12]**:  nAts, Peaks, Mid, Bottom, Kills,
+- **[14:59:18]**:  But then gets traded by Kayak. Cloud and Alpha have lurked into a link.
+- **[14:59:24]**:  Alpha kills one, add it on site.
+- **[14:59:26]**:  Then gets traded by KicksCloud.
+- **[14:59:33]**:  Trades, Kicks, and then Kayak kills Cloud, er, kills trexx, who is a link.
+- **[14:59:35]**:  Rotating from CT.
+- **[14:59:37]**:  Uh, then...
+- **[14:59:40]**:  Kayak kills purp0.
+- **[14:59:45]**:  12-5 for Fnatic.
+- **[15:00:08]**:  12-5 as in Team Liquid are up.
+- **[15:00:17]**:  Um, Chamber, Trip, B main, Crashies, B main, Cloud, Tiles.
+- **[15:00:19]**:  Alfajer, A-Main.
+- **[15:00:23]**:  Hovering, A, Lobby,
+- **[15:00:27]**:  Coaster, Hovering, and Attacker, Spawn.
+- **[15:00:29]**:  Crashies and Kayak.
+- **[15:00:33]**:  Looked like they're holding for B main aggression.
+- **[15:00:36]**:  Cloud.
+- **[15:00:41]**:  Second tile is holding for mid-aggression.
+- **[15:00:48]**:  Boaster, walk back towards Alpha, who has walked up A Main. Kayak and Crashies are spread.
+- **[15:00:58]**:  Slow clearing B main. Kayak dies to camo and then camo gets out. Untraded 4v5 for Fnatic.
+- **[15:01:06]**:  Crashies and Sage are fast rotating towards A.
+- **[15:01:08]**:  Alpha have...
+- **[15:01:13]**:  Walked up A main and are slowly walking out onto site.
+- **[15:01:18]**:  Booster, dice to Nets from A-Link.
+- **[15:01:20]**:  But gets rezzed by Cloud.
+- **[15:01:26]**:  A Prowler's Sight clears it. Cloud walls off A lane.
+- **[15:01:38]**:  Cloud plants for Cave, Alfajer, and crashies push Cave, but purp0 kills.
+- **[15:01:40]**:  Alfajer.
+- **[15:01:46]**:  Cloud kills one from Cave, trades, so it's now only a 3v4.
+- **[15:01:49]**:  For Fnatic, kamo, ults from Cave,
+- **[15:01:54]**:  Cloud and Crashies just chilling on site.
+- **[15:01:56]**:  Now it's a 2v2.
+- **[15:02:00]**:  Cloud and Boaster vs. Camo and trexx. Cloud dies on sight.
+- **[15:02:02]**:  Two trexx.
+- **[15:02:07]**:  Team Liquid taps, but Boaster sucks getting them off.
+- **[15:02:15]**:  1v1 Boaster vs. Kamo, and Boaster wideswings Kamo and kills Kamo 12-6.
+- **[15:02:54]**:  Crashies, Kayaks starting, B main again with a Chamber trip, B main, Clouds starting in mid tiles.
+- **[15:02:56]**:  Boosters starting at...
+- **[15:03:05]**:  Mid top, but not peaking mid. Alfajer starting, walking up A main. Crashies.
+- **[15:03:10]**:  Prowler'd B main and then runs back towards A while Kayak holds B main.
+- **[15:03:17]**:  Kayak regrouped with Alpha and A main. Boaster is Astra walling.
+- **[15:03:22]**:  A, like a Viper wall, Boaster peeks from top mid and then gets...
+- **[15:03:24]**:  Opt.
+- **[15:03:27]**:  4v5 for Fnatic, Kayak has...
+- **[15:03:29]**:  Walked into B-Main.
+- **[15:03:32]**:  Cloud regroups with Kayak.
+- **[15:03:39]**:  Crashies and Alpha are rotating from a lobby, fast, to B.
+- **[15:03:42]**:  Kayak and Cloud are execu-
+- **[15:03:48]**:  Nets, mollies, mains, so Kayak is alone on site.
+- **[15:03:57]**:  Kayak Peaks Heaven, but Nats kills Kayak, Cloud gets the trade on the Nats 3.
+- **[15:03:59]**:  Score for Fnatic.
+- **[15:04:10]**:  All three Fnatic players on site, but there are three Team Liquid players backside on B, so it's...
+- **[15:04:16]**:  Kicks also rotated, so now it's a 3v4 for Fnatic.
+- **[15:04:21]**:  Kicks, Paranoia's Sight, and...
+- **[15:04:26]**:  The 3v4 turned into a 0v4.
+- **[15:04:30]**:  Team Liquid wins 13-6.

@@ -1,0 +1,540 @@
+
+# FUT vs BBL Stage 2 Group Stage 2026 Notes
+**Date:** 2026-07-24 11:14:52
+
+- **[11:14:57]**: testing testing
+- **[11:15:02]**: hello
+- **[11:15:09]**: hello
+- **[11:15:22]**: 123 hello 123 hello
+- **[11:15:46]**: first map lotus
+- **[11:15:52]**: FUT starting
+- **[11:15:55]**: bbl starting
+- **[11:16:06]**: restarting defense
+- **[11:16:14]**: f u t
+- **[11:16:16]**: Defenders
+- **[11:16:50]**: FUT starting
+- **[11:16:55]**: fut starting defense
+
+# FUT vs BBL Stage 2 Group Stage 2026 Notes
+**Date:** 2026-07-24 11:17:34
+
+- **[11:17:40]**: FUT starting Defense
+- **[11:17:45]**: first map Lotus bbl starting attack
+- **[11:17:57]**: round 6 both teams on full bye
+- **[11:18:02]**: euro and safer on attack have Al
+- **[11:18:08]**: neon and raise on defensible
+- **[11:18:19]**: Giroud old speed good set of all into a link kills raise neon Rushes in with Alton trades
+- **[11:18:24]**: who is that the yard
+
+# FUT vs BBL Stage 2 Group Stage 2026 Notes
+**Date:** 2026-07-24 11:27:32
+
+
+# FUT vs BBL Stage 2 Group Stage 2026 Notes
+**Date:** 2026-07-24 11:29:02
+
+- **[11:29:09]**:  Testing.
+- **[11:29:13]**:  Hello, hello, hello, one...
+- **[11:29:29]**: Buried one, two, three, Youru Reyes.
+- **[11:29:31]**:  Yoru.
+- **[11:29:42]**:  Raze.
+- **[11:29:57]**: 
+- **[11:30:00]**:  First map, Lotus.
+- **[11:30:08]**:  Foot, Starting, Defense. F-U-T, Starting, Defense.
+- **[11:30:10]**:  BBL, Starting, Attack.
+- **[11:30:26]**: 
+- **[11:30:34]**:  FUT have Neon, Raze, Omen, Vyse.
+- **[11:30:36]**:  Skye.
+- **[11:30:45]**:  BBL have Omen, Yoru, Fade, Raze, and Cypher.
+- **[11:30:47]**: 
+- **[11:30:57]**:  I missed the first half, so we'll...
+- **[11:30:59]**:  Just skip right to the second half.
+- **[11:31:12]**: 
+- **[11:31:24]**: 
+- **[11:31:29]**:  The half ended 5-7 FUT to BBL.
+- **[11:31:42]**:  FUT are now on attack and beat the FUT.
+- **[11:31:49]**:  BBLR now.
+- **[11:31:57]**:  BBL are now in...
+- **[11:32:08]**:  BBL are defending.
+- **[11:32:16]**: 
+- **[11:32:31]**: 
+- **[11:32:41]**: 
+- **[11:32:47]**: 
+- **[11:32:49]**: 
+- **[11:32:56]**: 
+- **[11:33:12]**: 
+- **[11:33:27]**: 
+- **[11:33:30]**: 
+- **[11:33:34]**: 
+- **[11:33:38]**: 
+- **[11:33:41]**: 
+- **[11:33:56]**: 
+- **[11:34:02]**: 
+- **[11:34:18]**:  Effie T start 2 towards B, 3 towards A, Skye and Omen towards B. BBL start Slafron B,
+- **[11:34:24]**:  Be in the rest towards A.
+- **[11:34:30]**:  FUT, do a B-Split.
+- **[11:34:33]**:  For FUT, Players Die.
+- **[11:34:35]**:  Skyer, Man.
+- **[11:34:37]**:  Thanks guys.
+- **[11:34:50]**: 
+- **[11:34:58]**: 
+- **[11:35:09]**:  F-U-T on a full save, BBL on a full buy.
+- **[11:35:16]**:  Reforce by Anti-Eco. FUT5 stacking A.
+- **[11:35:26]**: ILLRABO
+- **[11:35:27]**:  H-R-E.
+- **[11:35:29]**:  PBL killed 2A Main.
+- **[11:35:31]**:  They... kill...
+- **[11:35:36]**:  Everyone but Vyse. Vyse gets one and then dies.
+- **[11:35:41]**:  BBO, Up to Nine with three players a lot.
+- **[11:35:48]**: 
+- **[11:35:52]**: 
+- **[11:35:57]**: 
+- **[11:36:02]**: 
+- **[11:36:04]**: 
+- **[11:36:09]**:  Foot, Starting with...
+- **[11:36:11]**:  War players towards Sea.
+- **[11:36:13]**:  Vyse, Towards A.
+- **[11:36:21]**:  3-foot players running to see, Omen and Vice Regre.
+- **[11:36:24]**:  BBL.
+- **[11:36:30]**:  One.
+- **[11:36:35]**: 
+- **[11:36:43]**:  BBL, Stack 4, Towards C.
+- **[11:36:47]**:  Leaving Omen A.
+- **[11:36:49]**:  BBL, Praller, C.
+- **[11:36:51]**:  Find Raze, C.
+- **[11:36:55]**:  The rest of the flip players go towards A.
+- **[11:37:05]**:  The Open-door and A and Skyflesh A.
+- **[11:37:11]**:  The 4A players of foot go into a link.
+- **[11:37:15]**:  Raze opens C-Dorn regroups A-Link.
+- **[11:37:20]**:  Flipplant Bomb B-5V5 retake.
+- **[11:37:29]**: 
+- **[11:37:33]**: 
+- **[11:37:39]**:  Bebele Fries and Waferscifer to retake C-Mound.
+- **[11:37:45]**:  Foot, Kill 3 on the retake only.
+- **[11:37:53]**:  Cypher, Open Store, Entrance, Beamane, the rest of the BBL players die.
+- **[11:38:01]**: 
+- **[11:38:04]**: 
+- **[11:38:06]**: 
+- **[11:38:08]**: 
+- **[11:38:11]**: 
+- **[11:38:15]**: 
+- **[11:38:17]**: 
+- **[11:38:22]**: 
+- **[11:38:24]**:  Foot, One, by the way.
+- **[11:38:27]**:  Currently 6-9.
+- **[11:38:33]**:  Vice starting B, the rest of the foot players starting A, they fast take A main.
+- **[11:38:39]**:  They open the A door.
+- **[11:38:45]**:  Vyse, Lurks all the way up to B, Main, Kill's Cypher on B.
+- **[11:38:52]**:  BBL Fade.
+- **[11:38:55]**:  Walks out of A-Dorn kills 4.
+- **[11:38:58]**:  Living only voice.
+- **[11:39:04]**:  Vyse gets spotted by the prowler.
+- **[11:39:12]**: 
+- **[11:39:17]**: 
+- **[11:39:26]**: 
+- **[11:39:43]**: 
+- **[11:39:46]**: 
+- **[11:40:01]**: 
+- **[11:40:10]**: 
+- **[11:40:17]**: 
+- **[11:40:26]**:  I stopped paying attention.
+- **[11:40:40]**:  11 foot to BBO. Foot just lost.
+- **[11:40:53]**: 
+- **[11:40:58]**: 
+- **[11:41:13]**: 
+- **[11:41:28]**:  Skibity.
+- **[11:41:31]**: 
+- **[11:41:34]**:  A-B-C-D-E.
+- **[11:41:49]**:  F, G. H, I, J, K, L, M, N.
+- **[11:42:05]**:  Heaven, OP, Q-R-S-T-U-V-W-X-Y-Z.
+- **[11:42:09]**: 
+- **[11:42:20]**:  FUT on a forced by with Stinger's and Guardian's, a full rush.
+- **[11:42:33]**:  Vyse and Ullman, left, Ullman, TP's and Dies. Vyse the only one remaining.
+- **[11:42:48]**:  With a Stinger, and C-Main.
+- **[11:43:04]**:  BBL, Omen, Trips, Vices, Wall, Flank, BBL, Stay 3 Stack.
+- **[11:43:10]**:  Tonsie, BBL Omen's stays watching or holding.
+- **[11:43:26]**:  Rotate.
+- **[11:43:41]**: 
+- **[11:43:56]**: 
+- **[11:44:06]**: 
+- **[11:44:22]**:  Sop, Zeus, Social B, Yeta J, Cross-Dilly, Loida, Loverdus Rock, Rosie, Larock.
+- **[11:44:25]**:  Cravin.
+- **[11:44:40]**: 
+- **[11:44:55]**: 
+- **[11:45:10]**: 
+- **[11:45:25]**: 
+
+# FUT vs BBL Stage 2 Group Stage 2026 Notes
+**Date:** 2026-07-24 12:00:32
+
+
+# FUT vs BBL Stage 2 Group Stage 2026 Notes
+**Date:** 2026-07-24 12:06:13
+
+- **[12:06:38]**:  Testing.
+- **[12:06:40]**:  Hello?
+- **[12:06:42]**:  Hello?
+- **[12:06:43]**:  Hello?
+- **[12:06:54]**:  Thanks for watching!
+- **[12:06:56]**:  Thanks for watching!
+- **[12:06:58]**:  Thanks for watching!
+- **[12:07:01]**:  1, 2, 3, 1, 2, 3.
+- **[12:07:03]**:  Thanks for watching!
+- **[12:07:05]**:  Thanks for watching!
+- **[12:07:07]**:  Thanks for watching!
+- **[12:07:08]**:  That's it.
+- **[12:07:25]**:  Thanks for watching!
+- **[12:07:27]**:  Soap, Zeus.
+- **[12:07:28]**:  Social Bull.
+- **[12:07:30]**:  Yetujey.
+- **[12:07:32]**:  KROSTALY
+- **[12:07:34]**:  Loita.
+- **[12:07:36]**:  Lovers Rock.
+- **[12:07:38]**:  Rose.
+- **[12:07:40]**:  Lar0k.
+- **[12:07:42]**:  Krevin.
+- **[12:07:44]**:  Thanks for watching!
+- **[12:07:46]**:  Thanks for watching!
+- **[12:07:57]**:  Thanks for watching!
+- **[12:07:59]**:  Thanks for watching!
+- **[12:08:01]**:  Thanks for watching!
+- **[12:08:12]**:  Thanks for watching!
+- **[12:08:14]**:  Thanks for watching!
+
+# FUT vs BBL Stage 2 Group Stage 2026 Notes
+**Date:** 2026-07-24 12:09:09
+
+- **[12:09:18]**:  One, two, three...
+- **[12:09:23]**:  Sup?
+- **[12:09:26]**:  Zeus, Sociable.
+- **[12:09:28]**:  Yetujey.
+- **[12:09:30]**:  KROSTALY.
+- **[12:09:32]**:  Loira.
+- **[12:09:34]**:  Lovers Rock.
+- **[12:09:36]**:  Rose.
+- **[12:09:39]**:  Loita, Loita, Lar0k, Crewen.
+- **[12:09:59]**:  BBL vs. Foot.
+- **[12:10:10]**:  This is the second map. First map was Lotus, BBL, 1.
+- **[12:10:12]**:  13.7
+- **[12:10:17]**:  Second map is Split. Currently foot are up 3-1.
+- **[12:10:24]**:  About to be 4-1.
+- **[12:11:00]**:  Bruh.
+- **[12:11:07]**:  Uh, Zeus has...
+- **[12:11:16]**:  SOP is Neon.
+- **[12:11:18]**:  Reduce is raised.
+- **[12:11:20]**:  Sociable is Omen.
+- **[12:11:26]**:  Yetujey is Viper, KROSTALY is Skye.
+- **[12:11:27]**:  Loita is...
+- **[12:11:31]**:  Lovers Rock is a Neon.
+- **[12:11:35]**:  Rose is Fade, Lar0k is Raze.
+- **[12:11:38]**:  Krevin is Vyse.
+- **[12:11:43]**:  Loita is Astra.
+- **[12:11:53]**:  But are on attack right now.
+- **[12:11:58]**:  Zeus and Sociable.
+- **[12:12:01]**:  Have ult.
+- **[12:12:06]**:  Loita, Lovers Rock, and Crevin have alt.
+- **[12:12:19]**:  Sociable starts outside of B main.
+- **[12:12:33]**:  KROSTALY, Darts and Sewers, Spike is towards A, Zeus Stop and Yetujey are outside A.
+- **[12:12:50]**:  BBL are on a light buy.
+- **[12:12:52]**:  Perceived by actual
+- **[12:12:54]**:  Lar0k has a hero rifle.
+- **[12:13:01]**:  Lar0k kills Krostaly in sewers and
+- **[12:13:07]**:  Zuth, Razult, Aesight, Kills, Rose.
+- **[12:13:10]**:  The remaining four...
+- **[12:13:15]**:  Foot players have A site, yetujey plants.
+- **[12:13:23]**:  Sociable ulted at some point, I don't remember.
+- **[12:13:27]**:  Lovers, Rock, Pops, Neon, Alt.
+- **[12:13:30]**:  SOP kills Krav in Heaven.
+- **[12:13:38]**:  Lovers Rock kills Zeus on sight, dies, Yetujey trades to Lovers Rock.
+- **[12:13:44]**:  Loita, Astrowall's Seat.
+- **[12:13:46]**:  1v2.
+- **[12:13:48]**:  Killsop.
+- **[12:13:50]**:  Sticks, Spike.
+- **[12:13:53]**:  Gets half.
+- **[12:13:57]**:  Yetujey, Clutches.
+- **[12:14:00]**:  Foot wins. Foot up 5-1.
+- **[12:14:36]**:  Sociable and raised.
+- **[12:14:38]**:  Sociable and Zeus start at side B main.
+- **[12:14:44]**:  SOP and KROSTALY start sewers towards mid.
+- **[12:14:46]**:  Yetujay starts outside A, lurking.
+- **[12:14:50]**:  Zeus regroups up mid with the other two.
+- **[12:14:53]**:  Lar0k results be heaven.
+- **[12:14:55]**:  Cleared as Mid.
+- **[12:14:57]**:  Kill Zeus.
+- **[12:15:01]**:  Yetujey kills Krevin on his A flank.
+- **[12:15:05]**:  Start rotating towards A while social bulls
+- **[12:15:11]**:  Stop, Kill, Rose, Ramp, all rotating.
+- **[12:15:24]**:  yetujey, Viper, Ult, Scythe, KROSTALY, Plants.
+- **[12:15:31]**:  Social Bull is on a late rotate.
+- **[12:15:46]**:  Sup, pups, neonaut.
+- **[12:16:02]**:  All right, I'm gonna focus more on positioning and
+- **[12:16:04]**:  Not just callout every micro.
+- **[12:16:17]**:  Footer up 6-1. They won the round.
+- **[12:16:41]**:  Yetujey starting sewers towards mid.
+- **[12:16:45]**:  Zoo starting, outside B main, the rest are starting.
+- **[12:16:47]**:  Amen.
+- **[12:16:54]**:  Zeus, Boombot, B, Main.
+- **[12:17:00]**:  The Rock and Lover's Rock are pushing up mid.
+- **[12:17:05]**:  Yetujey kills one mid and then gets traded.
+- **[12:17:09]**:  The A players start pushing up ramp.
+- **[12:17:16]**:  Social Bs now.
+- **[12:17:19]**:  Inserted into vent. Kills 1.
+- **[12:17:27]**:  The social bull kills another vent.
+- **[12:17:33]**:  Kriven kills one on A, gets traded.
+- **[12:17:43]**:  Zeus is B the entire game, so Krostaly starts rotating, but SocialB kills the last player.
+- **[12:17:45]**:  Can't be Heaven anyways.
+- **[12:17:47]**:  Foot up 8-1.
+- **[12:18:11]**:  I'm focusing more on attack micro here.
+- **[12:18:13]**:  Macro.
+- **[12:18:18]**:  So I'll just call out the agent names.
+- **[12:18:22]**:  Of the attacking team, which is Foot.
+- **[12:18:24]**:  Omen, Raze, Skye,
+- **[12:18:27]**:  Walking up mid.
+- **[12:18:31]**:  Neon and Viper lurking A.
+- **[12:18:37]**:  Omen, Paranoid, Bheaven,
+- **[12:18:39]**:  Zeus peeked and died.
+- **[12:18:42]**:  Uh, SOP died on A2 and OP.
+- **[12:19:01]**:  Omen and Skye freeze mid, while Yetujey holds mid.
+- **[12:19:07]**:  Yetujay starts silent, rotating through sewers to mid.
+- **[12:19:13]**:  KROSTALY and SociaBull die mid.
+- **[12:19:24]**:  Yetujey walks up mid, grabs the spike.
+- **[12:19:29]**:  Walks towards a male.
+- **[12:19:33]**:  Spots 1 rafters.
+- **[12:19:37]**:  Gets smoked off, tries to peek and kill, dies.
+- **[12:19:39]**:  7-2
+- **[12:20:14]**:  All 5 foot players starting mid.
+- **[12:20:18]**:  Raze, Neon, and Viper fast-pushing.
+- **[12:20:24]**:  B-Heaven, Omen, Alts, B-Stairs, Kills 1.
+- **[12:20:30]**:  Uh, Sop died mid, we got traded, Skye stayed B main.
+- **[12:20:32]**:  To pinch B...
+- **[12:20:35]**:  Yetujey kills one somewhere.
+- **[12:20:40]**:  KROSTALY kills the anchor on sight.
+- **[12:20:42]**:  3v1
+- **[12:20:44]**:  Lovers Rock has to save.
+- **[12:20:46]**:  That was a...
+- **[12:20:53]**:  Fast push mid with a Lurker B main.
+- **[12:20:55]**:  To Pinch B.
+- **[12:21:29]**:  I'm trying to describe the movements of the attackers to get a better understanding of...
+- **[12:21:33]**:  Attack macro, like defaulting.
+- **[12:21:38]**:  When to push, when to not, when to pull, when to...
+- **[12:21:51]**:  Yetujey once again throws the default Viper wall towards A.
+- **[12:21:56]**:  Rey's, Omen, and Skye towards B.
+- **[12:22:02]**:  Viper getting ready to throw an orb lineup towards mid.
+- **[12:22:07]**:  And Neon starting sewers towards mid.
+- **[12:22:09]**:  The boom bot be main.
+- **[12:22:15]**:  A... open Viper orb mid?
+- **[12:22:19]**:  Skye, Raze, and Neon group up mid.
+- **[12:22:21]**:  Yetujey holds a main from...
+- **[12:22:23]**:  Ropes.
+- **[12:22:28]**:  Three mid players start walking up, they start pushing.
+- **[12:22:31]**:  Be Heaven with a Flash.
+- **[12:22:36]**:  Sop, Dice, Bheaven,
+- **[12:22:39]**:  KROSTALY, KILLS1BHEAVEN.
+- **[12:22:44]**:  KROSTALY KILLS 2 JUMPING OUT OF B HEAVEN.
+- **[12:22:47]**:  Foot have sight.
+- **[12:22:48]**:  3NC
+- **[12:22:51]**:  One BBL player, Lar0k.
+- **[12:22:53]**:  Heaven,
+- **[12:22:57]**:  Yetujey rotates back to B main.
+- **[12:23:02]**:  BBLF to save.
+- **[12:23:35]**:  Start slowly hunting.
+- **[12:23:41]**:  And then they stop.  Foot up 9-2.
+- **[12:23:59]**:  Yetujey throws default Viper wall, KROSTALY
+- **[12:24:03]**:  Aspikes starting in Sewers towards mid.
+- **[12:24:32]**:  Uh... Omen follows Sky...
+- **[12:24:34]**:  Starting outside B again.
+- **[12:24:37]**:  Neon towards A with the Viper, Raze, Boombots, the main once again.
+- **[12:24:39]**:  Sky flashes.
+- **[12:24:41]**:  I believe Vents, but guess no one.
+- **[12:24:44]**:  Omen just walks up mid tucked into a...
+- **[12:24:49]**:  Omensmoke.
+- **[12:24:52]**:  Peaks Vence doesn't get a kill.
+- **[12:24:54]**:  Omen is stuck inserted mid while the...
+- **[12:24:56]**:  Rest of the footplayers go A fast.
+- **[12:24:58]**:  Yetujey dies.
+- **[12:25:01]**:  Top trades, but Zeus died from a Raze nade, Social Bull gets one on B.
+- **[12:25:04]**:  KROSTALY KILLS ROSE TRYING TO AGGRESS A MAIN.
+- **[12:25:07]**:  Put players start fast rotating to A.
+- **[12:25:09]**:  Social Bull kills one rotating to B through stairs.
+- **[12:25:12]**:  SOP and KROSTALY rotate back to A.
+- **[12:25:13]**:  After...
+- **[12:25:15]**:  Omen gets traded.
+- **[12:25:18]**:  KROSTALY plants on...
+- **[12:25:20]**:  E-Suite.
+- **[12:25:22]**:  And alts? They know Vyse's screens?
+- **[12:25:24]**:  Sup is heaven.
+- **[12:25:26]**:  Silly dogs vice-screen.
+- **[12:25:33]**:  They double hold, high-low, Vyse is dead, foot up, 10-2.
+- **[12:25:47]**:  Thanks for watching!
+- **[12:27:59]**:  Half-slot BBL now on attack.
+- **[12:28:06]**:  Raze and Astra started outside B main. Raze once again
+- **[12:28:08]**:  Boombots, B-Main,
+- **[12:28:10]**:  Vyse starting in sewer towards the mid-
+- **[12:28:12]**:  Fade and Neon.
+- **[12:28:14]**:  Starting at Side A.
+- **[12:28:20]**:  The mid players are just...
+- **[12:28:22]**:  Staying, holding mid.
+- **[12:28:25]**:  Fade, Prowlers, Ramp.
+- **[12:28:30]**:  Neon and Fade.
+- **[12:28:34]**:  Take aggression on A.
+- **[12:28:38]**:  Then Fallback, Raze, and Vyse.
+- **[12:28:40]**:  Regroup Ramen.
+- **[12:28:43]**:  Astra is holding a deep angle on B main.
+- **[12:28:52]**:  Vice and Fade. Regroup mid. Spike drop to Vice. Vice goes back to B main. Neon goes back to B main.
+- **[12:28:54]**:  Fade.
+- **[12:28:56]**:  Tucked into mid.
+- **[12:29:01]**:  BORN be main now, it's gonna be a b-hit.
+- **[12:29:05]**:  There's two footplayers on site, Neon and Omen.
+- **[12:29:10]**:  Lovers Rock dashes onto site.
+- **[12:29:19]**:  All the paranoia causes the rest to be stuck in B main but they still kill one back site and lovers rock kills another one on site.
+- **[12:29:23]**:  Rose pinches from heaven and kills one.
+- **[12:29:25]**:  Re-interest site.
+- **[12:29:27]**:  There's five on-site and two...
+- **[12:29:29]**:  Ooh, Foot Players Heaven.
+- **[12:29:35]**:  Yetujey kills Kriven.
+- **[12:29:38]**:  Yetujey Kills Rose.
+- **[12:29:40]**:  And then...
+- **[12:29:44]**:  Zeus and Yetujey die. It's...
+- **[12:29:46]**:  Now, 10-3.
+- **[12:30:14]**:  Astra and Rey start outside B main.
+- **[12:30:19]**:  Fade starts, Ramen, Neon starts, Seaworth towards mid, Vyse starts A.
+- **[12:30:25]**:  They boombot B-man once again. Astra walks up B-man, taking the space.
+- **[12:30:28]**:  Raze regroups mid with Fade and Neon.
+- **[12:30:33]**:  They walk up mid, start taking space.
+- **[12:30:38]**:  Vyse is waiting for an aggressive push on A that'll never come.
+- **[12:30:41]**:  Neon gets 2 mid with the
+- **[12:30:44]**:  Uh, Marshal and then Dyes.
+- **[12:30:47]**:  Raze gets another one. Vents.
+- **[12:30:50]**:  Astra is lurked on B.
+- **[12:30:52]**:  What don't know...
+- **[12:30:56]**:  Astra gets the two remaining footplayers.
+- **[12:31:00]**:  They won the round 10-4 for foot.
+- **[12:31:22]**:  BBL have all rifles except for two Bulldogs.
+- **[12:31:26]**:  Put on a fold by Astra and Raze once again outside B main.
+- **[12:31:28]**:  Fade, Ramen,
+- **[12:31:32]**:  Neon, Seward, Smid, Vyse, A.
+- **[12:31:35]**:  Raze, Boombots, B-Main.
+- **[12:31:41]**:  Ashtray gets pushed back by Paranoia, Breeze, Nigg0t, and...
+- **[12:31:42]**:  Boomba.
+- **[12:31:45]**:  Fade, Raze, and Neon walk up mid.
+- **[12:31:48]**:  Or actually not walking, they're fighting mid.
+- **[12:31:50]**:  They take vents, laces still, and aiming.
+- **[12:31:58]**:  Raze and Neon jump down vents, kill...
+- **[12:31:59]**:  Yetujey.
+- **[12:32:04]**:  Fade, Neon, Raze, Invents.
+- **[12:32:08]**:  Walking back towards, uh, B-Heaven.
+- **[12:32:14]**:  Astro walking back towards B main, yetujey still A main.
+- **[12:32:17]**:  I mean, not yetujey, sorry, Vyse still MN.
+- **[12:32:23]**:  Rey's walking back towards A while Neon-
+- **[12:32:26]**:  Fade, Fake, Pheaven.
+- **[12:32:30]**:  They both die, be Heaven, due to a callout.
+- **[12:32:32]**:  Astra, Raze,
+- **[12:32:34]**:  And vice versa.
+- **[12:32:37]**:  Regroup up A together.
+- **[12:32:48]**:  They smoke A to hit, but they go ramp, all three.
+- **[12:32:57]**:  All three flood onto site.
+- **[12:33:02]**:  Raze starts planting, they kill the one on site.
+- **[12:33:05]**:  Astra and Rey stay on-site while Vyse...
+- **[12:33:09]**:  Goes back ramp. The bomb is planted for heaven.
+- **[12:33:16]**:  Vyse fights someone ramped
+- **[12:33:20]**:  And that's a 2v3 for BBL.
+- **[12:33:23]**:  Asher and Rey's The Concert.
+- **[12:33:34]**:  Raze gets two, then dies. It's traded 1v1 now.
+- **[12:33:36]**:  Astra...
+- **[12:33:38]**:  And a clutch.
+- **[12:33:42]**:  Didn't let them half, which means there's no time on the bomb.
+- **[12:33:45]**:  I thought I was the only one alive, but...
+- **[12:33:49]**:  BBL won the bonus round, it's 10-5 for Foot.
+- **[12:34:22]**:  Asher, Reset, Side B, Main, Fade, Ramen,
+- **[12:34:25]**:  Spike, Vyse, and Neon outside A.
+- **[12:34:27]**:  They boom up, beat me in again.
+- **[12:34:31]**:  Uh, Neon kills one pushing out of...
+- **[12:34:35]**:  A with an Outlaw and then kills another one with a Shorty.
+- **[12:34:37]**:  Alton overheats on A, dies.
+- **[12:34:44]**:  Fade and Raze walk into B-Heaven while Astra holds B-Main.
+- **[12:34:47]**:  Vyse slow walks back towards mid.
+- **[12:34:53]**:  Wraiths and Fade walk out rafters on B and kill one.
+- **[12:34:56]**:  And then gets traded, uh, Rose dies.
+- **[12:35:03]**:  Vyse grabs the spike that was in Ramen and goes back B main to B site.
+- **[12:35:06]**:  It's a 3v2 for BBL.
+- **[12:35:10]**:  Uh...
+- **[12:35:17]**:  Now it's a 1v1 for Foot and Loita Clutches.
+- **[12:35:22]**:  It is 10-6 for foot.
+- **[12:35:47]**:  Uh, all five players towards B.
+- **[12:35:51]**:  Except Fade is in ramen towards mid again.
+- **[12:35:57]**:  They trap play the orb.
+- **[12:36:01]**:  They kill enemy raids.
+- **[12:36:09]**:  Fade regrouped with BEE, so it's five men.
+- **[12:36:12]**:  B-Hit from B-Main.
+- **[12:36:14]**:  They get stalled by Viper, Molly.
+- **[12:36:16]**:  After Astra ulting...
+- **[12:36:19]**:  They cancel and they freeze. They hold B main.
+- **[12:36:22]**:  Ashtra dies while holding B main.
+- **[12:36:28]**:  BBL, regroup, B main.
+- **[12:36:32]**:  Which is the correct call, cause foot...
+- **[12:36:37]**:  Over-rotated to A, 3-stacking A, leaving yetujey solo-hold B.
+- **[12:36:44]**:  Fade goes back mid.
+- **[12:36:50]**:  Oh, nevermind, Silent walks up mid, then re-clears Prowler.
+- **[12:36:53]**:  Clears, Mail, and Bheaven.
+- **[12:36:59]**:  Locks at B-Heaven. It's looking like a B-Split.
+- **[12:37:11]**:  Uh, lovers rock dies going out of B main but then gets traded.
+- **[12:37:14]**:  Or, uh, Vyse gets the trade.
+- **[12:37:27]**:  Uh, Vyce Wall goes off-link.
+- **[12:37:31]**:  Insociable, Vice, Pops, Vice, Salt.
+- **[12:37:39]**:  Lar0k holds flank, kills the flanker.
+- **[12:37:42]**:  KREVN KILLS THE ONE HEAVEN
+- **[12:37:49]**:  Oh my god, KROSTALY clutches a 1v3 with clean shots from C2.
+- **[12:37:53]**:  Now it's 11-6 for foot.
+- **[12:38:24]**:  Neon and Astra start at side B main.
+- **[12:38:30]**:  Vyse and Raze also start outside B main, Fade starts towards mid from Raman.
+- **[12:38:36]**:  They don't use any utility to take B main, and they take it free.
+- **[12:38:39]**:  Fade walks up mid, also they're on a
+- **[12:38:41]**:  Light by...
+- **[12:38:44]**:  Uh, Fade, Dive, Mid...
+- **[12:38:48]**:  The rest of the player is...
+- **[12:38:52]**:  Kind of run out of the main...
+- **[12:38:53]**:  Three of them dies.
+- **[12:38:58]**:  Neon gets one with the outlaw that they had.
+- **[12:39:00]**:  1v4.
+- **[12:39:08]**:  And you die, it's 12-6 for foot.
+- **[12:39:35]**:  Astra starts B-Main, Fade starts Ramen.
+- **[12:39:38]**:  To mid again, Neon starts sewer to mid again.
+- **[12:39:40]**:  Vistarts, A-Main,
+- **[12:39:44]**:  Raze starts outside B main as well. Boombots.
+- **[12:39:46]**:  P-Main,
+- **[12:39:49]**:  And then goes back mid with Fade and Neon.
+- **[12:40:01]**:  Fade, Prowler's mid, catches one, Neon stuns mid to try to get the tag, but...
+- **[12:40:05]**:  They don't get to kill yetujey who got out in time for mid.
+- **[12:40:11]**:  Astra and Vyse still holding the main.
+- **[12:40:17]**:  Fade, Neon, Raze, Holding Mid.
+- **[12:40:26]**:  Neon dies, but Raze and Fade trade by getting three mid. It's a 4v2 for BBL.
+- **[12:40:29]**:  Astra slowly starts rotating back towards A-
+- **[12:40:32]**:  Where the rest of the team is going.
+- **[12:40:36]**:  Raze, Fade, and Vyse, Walking, and Aim.
+- **[12:40:38]**:  cpcgamer.com
+- **[12:40:45]**:  All foot, gamble, stack, B with their two players.
+- **[12:40:55]**:  Place puts wall down, A ramp.
+- **[12:40:59]**:  The ice screen's A is clear.
+- **[12:41:02]**:  Fade. Plants.
+- **[12:41:11]**:  SoP peeks out of Heaven, kills Lar0k on top of TV, but vice-trade.
+- **[12:41:13]**:  Crystalline, a 1v3.
+- **[12:41:27]**:  They know Skye is Heaven.
+- **[12:41:31]**:  KROSTALY goes...
+- **[12:41:35]**:  Oh, wait. Yeah.
+- **[12:41:40]**:  KROSTALY just playing exits.
+- **[12:41:45]**:  KROSTALY almost dies to spam.
+- **[12:41:50]**:  BBL went with Astra, Raze,
+- **[12:41:59]**:  Uh, Astra, Fade, and Vyse alive. Fade has all it's now, 12-7 for foot.
+- **[12:42:01]**:  KROSTALY, KEPT, SKY, ULT.
+- **[12:42:11]**:  And the timeout.
+- **[12:43:17]**:  Outfit have 4 alts, Azusa, Zeon.
+- **[12:43:20]**:  And without ult, which is Raze ult.
+- **[12:43:28]**:  BBL have one all, it's Fade all, Fade, Astra, Vice, Dart, Outside, B, Rage,
+- **[12:43:31]**:  Sewer is towards the mid.
+- **[12:43:40]**:  Nyana rushes mid with Judge and Stun kills one in advance.
+- **[12:43:46]**:  Raze tries going B-Heaven fast, but gets killed.
+- **[12:43:49]**:  Vice, Fade, and Run.
+- **[12:43:54]**:  The Astra push the main, kill one, and then
+- **[12:43:58]**:  KROSTALY KILLS 2 COMING OUT OF B MAIN.
+- **[12:44:00]**:  It's a 2v2 now.
+- **[12:44:08]**:  KROSTALY kills KROSTALY aces and wins the map for them, 13-7.

@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap');
+
+:root {
+  /* Husson Green */
+  --md-primary-fg-color: #004c42;
+  --md-primary-bg-color: #ffffff;
+  
+  /* Husson Gold */
+  --md-accent-fg-color: #b79a5f; 
+  --md-accent-bg-color: #ffffff;
+}
+
+[data-md-color-scheme="slate"] {
+  /* Husson Green */
+  --md-primary-fg-color: #004c42;
+  --md-primary-bg-color: #0f1923;
+  
+  /* Valorant Red for dark mode accent */
+  --md-accent-fg-color: #ff4655; 
+  --md-accent-bg-color: #0f1923;
+  
+  /* Valorant Dark Blue background */
+  --md-default-bg-color: #0f1923;
+  --md-default-fg-color: #ece8e1;
+  
+  /* Slate surfaces adapted to Valorant */
+  --md-default-bg-color--light: #162533;
+  --md-default-bg-color--lighter: #1d3143;
+  --md-default-bg-color--lightest: #243d54;
+}
+
+[data-md-color-scheme="default"] {
+  /* Valorant Off-White background */
+  --md-default-bg-color: #ece8e1;
+  --md-default-fg-color: #0f1923;
+}
+
+/* Valorant-style Typography for Headings */
+h1, h2, h3, h4, h5, h6, .md-nav__title, .md-header__title {
+  font-family: 'Oswald', sans-serif !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}

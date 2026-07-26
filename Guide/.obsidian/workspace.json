@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1. Protocols/Attack/1. Defaulting.md",
+                "file": "1. Protocols/Attack/4. Economy Protocols.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1. Defaulting"
+              "title": "4. Economy Protocols"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1. Protocols/Attack/1. Defaulting.md",
+                "file": "1. Protocols/Attack/4. Economy Protocols.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 1. Defaulting"
+              "title": "Backlinks for 4. Economy Protocols"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1. Protocols/Attack/1. Defaulting.md",
+                "file": "1. Protocols/Attack/4. Economy Protocols.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from 1. Defaulting"
+              "title": "Outgoing links from 4. Economy Protocols"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1. Protocols/Attack/1. Defaulting.md",
+                "file": "1. Protocols/Attack/4. Economy Protocols.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of 1. Defaulting"
+              "title": "Outline of 4. Economy Protocols"
             }
           }
         ]
@@ -185,22 +185,22 @@
   },
   "active": "740c3e6e9ceb224f",
   "lastOpenFiles": [
-    "2. Role Responsibilities/Initiator.md",
+    "1. Protocols/Defense/3. Economy Protocols.md",
+    "1. Protocols/Attack/4. Economy Protocols.md",
     "1. Protocols/Attack/1. Defaulting.md",
+    "2. Role Responsibilities/Initiator.md",
     "index.md",
     "2-Role Responsibilities/Controller.md",
     "2. Role Responsibilities/Sentinel.md",
     "2. Role Responsibilities/Duelist.md",
     "2. Role Responsibilities/Controller.md",
     "2. Role Responsibilities",
-    "1. Protocols/Defense/3. Economy Protocols (Defense).md",
     "1. Protocols/Defense/2. Retakes.md",
     "1. Protocols/Defense/1. Default Holds.md",
     "1. Protocols/Defense/(WIP) Site Anchoring.md",
     "1. Protocols/Defense/(WIP) Advantage.md",
     "1. Protocols/Defense/(WIP) Mid Round.md",
     "1. Protocols/Defense/(WIP) Disadvantage.md",
-    "1. Protocols/Attack/4. Economy Protocols.md",
     "1. Protocols/Attack/3. Post-Plant.md",
     "1. Protocols/Attack/(WIP) Mid Round.md",
     "1. Protocols/Attack/2. Site Executions.md",

@@ -23,3 +23,5 @@ Our playbook is structured into several key areas:
 - **(WIP) Coaching**: Tools for coaches and IGLs, including VOD review frameworks and calling guides.
 - **(WIP) External Resources**: Links, VOD analysis, and professional communications references.
 - **(WIP) Codewords**: Fast audio triggers and situational shorthands.
+
+

@@ -6,7 +6,7 @@ Attacking or defending, the Controller's primary job is to block sightlines in a
 
 # **Attack**
 
-## **[Defaulting](../1. Protocols/Attack/1. Defaulting.md)**
+## **[Defaulting](../1.%20Protocols/Attack/1.%20Defaulting.md)**
 
 When defaulting, your job as a Controller is very simple: Create questions for the defenders and give your teammates safe passage by blocking holds and crossfires.
 
@@ -14,11 +14,11 @@ When defaulting, your job as a Controller is very simple: Create questions for t
 
 * **Become the Lurker**: Because you're in control of creating lurk timings, it often makes sense that the Controller will take advantage of these timings. However, if you're the primary Controller, you need to be extra careful when lurking as dying can mean leaving your teammates without smokes.
 
-## **[Site Executions](../1. Protocols/Attack/2. Site Executions.md)**
+## **[Site Executions](../1.%20Protocols/Attack/2.%20Site%20Executions.md)**
 
 Your job when executing a site is to make it difficult for the defenders to flood onto site. The best way is to smoke the chokepoints the defenders can retake from, creating crossfires for your entire team.
 
-## **Post-Plant**
+## **[Post-Plant](../1.%20Protocols/Attack/3.%20Post-Plant.md)**
 
 In a post-plant, a Controller can have 2 roles: anchoring and delaying.
 
@@ -28,7 +28,7 @@ In a post-plant, a Controller can have 2 roles: anchoring and delaying.
 
 # **Defense**
 
-## **Default Holds**
+## **[Default Holds](../1.%20Protocols/Defense/1.%20Default%20Holds.md)**
 
 By default, a controller will typically play between the sites in order to quickly smoke every site on demand. Your job as a Controller on defense is to basically save your team.
 
@@ -39,7 +39,7 @@ By default, a controller will typically play between the sites in order to quick
 
 Every Controller has the capability to anchor a site, not just by using their smokes, but the additional stalling util each of them have. For example, you can halt an exec with a well-timed Paranoia.
 
-## **Retakes/Floods**
+## **[Retakes/Floods](../1.%20Protocols/Defense/2.%20Retakes.md)**
 
 You have 2 options as a Controller to make retaking/flooding easier:
 

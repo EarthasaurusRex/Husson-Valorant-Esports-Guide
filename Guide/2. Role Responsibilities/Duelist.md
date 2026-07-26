@@ -6,7 +6,7 @@ Your job is to make space and get kills. Don't overcomplicate it. You need your 
 
 # **Attack**
 
-## **[Defaulting](../1. Protocols/Attack/1. Defaulting.md)**
+## **[Defaulting](../1.%20Protocols/Attack/1.%20Defaulting.md)**
 
 When defaulting, fight for neutral space and get an opening pick without dying for nothing.
 
@@ -16,7 +16,7 @@ When defaulting, fight for neutral space and get an opening pick without dying f
 
 * **Hold the Line**: Once you take space, stay there. Making them worry about you stops them from flanking and locks them in place.
 
-## **[Site Executions](../1. Protocols/Attack/2. Site Executions.md)**
+## **[Site Executions](../1.%20Protocols/Attack/2.%20Site%20Executions.md)**
 
 When the IGL calls the hit, you go first. Period. Your job is to make them shoot at you so your team can trade.
 
@@ -24,7 +24,7 @@ When the IGL calls the hit, you go first. Period. Your job is to make them shoot
 * **Explode Deep**: When you go in, go deep. Make the defenders physically turn around so your team can shoot them in the back of the head.  
 * **The Stranded Protocol**: If you go in and they molly the choke point behind you, stay alive. Don't take a stupid fight. Hide until your team can push through to help you.
 
-## **Post-Plant**
+## **[Post-Plant](../1.%20Protocols/Attack/3.%20Post-Plant.md)**
 
 Spike is down. Now you make their retake a nightmare.
 
@@ -36,7 +36,7 @@ Spike is down. Now you make their retake a nightmare.
 
 # **Defense**
 
-## **Default Holds**
+## **[Default Holds](../1.%20Protocols/Defense/1.%20Default%20Holds.md)**
 
 On defense, grab early info and make them uncomfortable.
 
@@ -50,7 +50,7 @@ You don't have the kit to hold a site against five people. Don't try to be a Sen
 * If you get left alone against a full execute, your goal is staying alive. Get one kill from a weird angle and run away, or just give up the site and wait for the retake. Do not die in the first five seconds.  
 * Use your speed. Rotate fast to help your actual anchors when a hit comes.
 
-## **Retakes/Floods**
+## **[Retakes/Floods](../1.%20Protocols/Defense/2.%20Retakes.md)**
 
 Retakes are just attack hits. Do the same thing.
 

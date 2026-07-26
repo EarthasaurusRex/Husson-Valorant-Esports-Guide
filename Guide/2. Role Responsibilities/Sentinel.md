@@ -6,7 +6,7 @@ You lock down the map. Your job is to secure space, block off flanks, and anchor
 
 # **Attack**
 
-## **[Defaulting](../1. Protocols/Attack/1. Defaulting.md)**
+## **[Defaulting](../1.%20Protocols/Attack/1.%20Defaulting.md)**
 
 When defaulting, you are our insurance policy. Make sure nobody shoots us in the back.
 
@@ -14,7 +14,7 @@ When defaulting, you are our insurance policy. Make sure nobody shoots us in the
 * **The Lurk Role:** Since your util works passively, you should be lurking. Sit quietly on the other side of the map. If they over-rotate, you just walk onto an empty site and win us the round.  
 * **Patience is Key:** Stop pushing like an idiot. If you die early, your traps turn off, and we get flanked. Stay alive.
 
-## **[Site Executions](../1. Protocols/Attack/2. Site Executions.md)**
+## **[Site Executions](../1.%20Protocols/Attack/2.%20Site%20Executions.md)**
 
 When we hit a site, you bring up the rear. Don't try to go in first.
 
@@ -22,7 +22,7 @@ When we hit a site, you bring up the rear. Don't try to go in first.
 * **Instant Lockdown:** The second we have the site, throw your util down on their choke points. Lock it up before they even start to retake.  
 * **Trading the Rear:** Watch our backs. If someone pushes through a smoke behind us, you shoot them.
 
-## **Post-Plant**
+## **[Post-Plant](../1.%20Protocols/Attack/3.%20Post-Plant.md)**
 
 Spike is planted. Now you do what you do best: Anchor.
 
@@ -35,7 +35,7 @@ Spike is planted. Now you do what you do best: Anchor.
 
 # **Defense**
 
-## **Default Holds**
+## **[Default Holds](../1.%20Protocols/Defense/1.%20Default%20Holds.md)**
 
 On defense, make them hate hitting your site.
 
@@ -49,7 +49,7 @@ On defense, make them hate hitting your site.
 * **The "Turtle" Hold:** If five guys hit your site, stop ego-peeking. Hide deep on site and throw your util.  
 * **Delay Over Kills:** Staying alive is way more important than getting one kill and dying instantly. Stall the plant so we have time to rotate and help you.
 
-## **Retakes/Floods**
+## **[Retakes/Floods](../1.%20Protocols/Defense/2.%20Retakes.md)**
 
 If they hit the other site, you're going to be the last one to the party.
 

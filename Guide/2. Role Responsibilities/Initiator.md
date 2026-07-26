@@ -6,7 +6,7 @@ Your job is to get information. If you don't, your Duelist dies. Use your utilit
 
 # **Attack**
 
-## **[Defaulting](../1. Protocols/Attack/1. Defaulting.md)**
+## **[Defaulting](../1.%20Protocols/Attack/1.%20Defaulting.md)**
 
 When defaulting, find out where the defenders are and tell the team where it's safe to move.
 
@@ -14,7 +14,7 @@ When defaulting, find out where the defenders are and tell the team where it's s
 * **Utility Conservation:** Stop blowing your one-time util on nothing. Keep your flashes and shocks for the actual site hit unless you're setting up a specific early kill.  
 * **Buddy System:** Do not walk around by yourself. Grab a Duelist. You flash or dart, they swing and shoot. That's the formula.
 
-## **[Site Executions](../1. Protocols/Attack/2. Site Executions.md)**
+## **[Site Executions](../1.%20Protocols/Attack/2.%20Site%20Executions.md)**
 
 When we hit a site, you set the stage. Your utility is what breaks them.
 
@@ -22,7 +22,7 @@ When we hit a site, you set the stage. Your utility is what breaks them.
 * **The Second Man In:** Be right behind your Duelist. If they die, you trade them immediately. No hesitation.  
 * **Breaking Traps:** If you have damage util like shock darts or a nade, blow up their trips before we walk into them.
 
-## **Post-Plant**
+## **[Post-Plant](../1.%20Protocols/Attack/3.%20Post-Plant.md)**
 
 Spike is planted. Now you support and stall.
 
@@ -34,7 +34,7 @@ Spike is planted. Now you support and stall.
 
 # **Defense**
 
-## **Default Holds**
+## **[Default Holds](../1.%20Protocols/Defense/1.%20Default%20Holds.md)**
 
 On defense, find out what they're doing without dying for it.
 
@@ -47,7 +47,7 @@ On defense, find out what they're doing without dying for it.
 * **The Secondary Anchor:** You aren't a Sentinel. You're the backup. Use your flashes and scans to mess up their timing and stall until the team gets there.  
 * **Playing for Retake:** You can't hold off five players alone. Use your util to stall, but if it gets overwhelming, get out and play retake. Staying alive is better than dying for zero.
 
-## **Retakes/Floods**
+## **[Retakes/Floods](../1.%20Protocols/Defense/2.%20Retakes.md)**
 
 Retakes are your time to step up. You crack open the post-plant.
 

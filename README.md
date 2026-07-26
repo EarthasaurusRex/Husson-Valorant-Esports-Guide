@@ -1,6 +1,6 @@
-# Valorant Tactical & Coaching Handbook
+# Husson Valorant Esports Guide
 
-This repository serves as a systematic handbook for team play, individual improvement, macro decision-making, and communication discipline in competitive Valorant.
+Welcome to the **Husson Valorant Esports Guide**. This repository serves as a systematic handbook for team play, individual improvement, macro decision-making, and communication discipline for the Husson University competitive Valorant teams.
 
 ---
 
@@ -14,22 +14,15 @@ Competitive Valorant requires reducing cognitive load during high-pressure scena
 
 ---
 
-## Repository Structure
+## Guide Structure
 
-```
-Valorant Green/
-├── README.md                           # Master Handbook overview and core philosophy
-├── 01_protocols/                       # Standard operating procedures for round scenarios
-│   ├── man_advantage.md                # 5v4, 4v3, 3v2 closing discipline
-│   ├── man_down.md                     # 4v5, 3v4, 2v3 comeback protocols
-│   ├── retakes_and_postplant.md        # Site holds, retake synchronization & defuse mechanics
-│   └── eco_and_bieco.md                # Distance management, bonus rounds & hero buys
-├── 02_codewords/                       # Fast audio triggers & situational shorthands
-│   └── codeword_matrix.md              # Trigger situations, audibles & behavioral cues
-└── 03_coaching/                        # Coaching tools & leadership frameworks
-    ├── vod_review_framework.md         # VOD analysis structure & review templates
-    └── igl_calling_guide.md            # Mid-round decision trees & shotcalling guidelines
-```
+Our playbook is structured into several key areas:
+
+- **1. Protocols**: Standard operating procedures for round scenarios, separated by Attack and Defense (Defaulting, Executions, Post-Plant, Retakes, Economy).
+- **2. Role Responsibilities**: Defined playstyles, positioning expectations, and utility usage for Controllers, Duelists, Initiators, and Sentinels.
+- **3. Coaching**: Tools for coaches and IGLs, including VOD review frameworks and calling guides.
+- **4. External Resources**: Links, VOD analysis, and professional communications references.
+- **(WIP) Codewords**: Fast audio triggers and situational shorthands.
 
 ---
 
@@ -45,6 +38,6 @@ Valorant Green/
 
 ## Usage Guidelines
 
-- **Coaches**: Use `03_coaching/vod_review_framework.md` to structure VOD reviews and player development plans.
-- **In-Game Leaders**: Utilize `03_coaching/igl_calling_guide.md` and `02_codewords/codeword_matrix.md` to streamline mid-round calls.
-- **Players**: Internalize `01_protocols/` for positioning, trade discipline, and round state management.
+- **Coaches**: Use the Coaching section to structure VOD reviews and player development plans.
+- **In-Game Leaders**: Utilize the Role Responsibilities and Protocols to streamline mid-round calls.
+- **Players**: Internalize the Protocols for positioning, trade discipline, and round state management.

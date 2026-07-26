@@ -28,5 +28,9 @@ theme:
 # Use the Guide folder as the source for docs
 docs_dir: 'Guide'
 
+# Hide WIP documents from the generated site
+exclude_docs: |
+  *(WIP)*
+
 # Output the built site to a hidden folder
 site_dir: '.site'

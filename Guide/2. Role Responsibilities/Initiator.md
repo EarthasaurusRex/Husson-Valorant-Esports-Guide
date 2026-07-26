@@ -39,7 +39,7 @@ Spike is planted. Now you support and stall.
 On defense, find out what they're doing without dying for it.
 
 * **The Info Tap:** Throw your rechargeable scan down a main lane right away. If you spot four, we know where they are. If you see zero, we stack the other site.  
-  * If they keep hard-rushing us, save that recon to farm them during their execute instead of blowing it early.  
+    * If they keep hard-rushing us, save that recon to farm them during their execute instead of blowing it early.  
 * **Reassurance:** If it's dead quiet and everyone's stressed, use a piece of util to clear an area. Stop guessing and get facts.
 
 ### **Anchoring**

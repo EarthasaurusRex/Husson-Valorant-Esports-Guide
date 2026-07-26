@@ -29,7 +29,7 @@ Spike is planted. Now you do what you do best: Anchor.
 * **The Zero-Peeking Rule:** Hide deep on site in a safe spot. Your only job is to stay alive and listen for the defuse. Do not peek first.  
 * **Play Off the Team:** Let the other guys fight from off-site. If they start shooting, you swing and help them.  
 * **Utility Stalling:** If you have mollies, stagger them. Bleed the clock.  
-  * If they keep shooting your second molly before you pop it, pop it early or learn some lineups.
+    * If they keep shooting your second molly before you pop it, pop it early or learn some lineups.
 
 ---
 

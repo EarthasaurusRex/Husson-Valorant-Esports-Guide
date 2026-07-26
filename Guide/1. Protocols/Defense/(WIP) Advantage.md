@@ -16,8 +16,8 @@ When you get the first pick, force them to scramble. They have fewer players and
 - Never play alone when you have the numbers advantage.
 - **Execution**: Move into 2-2 or 3-2 setups. Hold tight crossfires on the chokes.
 - **Role Dynamics**:
-  - **Duelists**: Stop pressing W. Set up a crossfire with your teammate and wait.
-  - **Initiators**: Save your dart or drone for the 30-second mark to see where they are actually committing.
+    - **Duelists**: Stop pressing W. Set up a crossfire with your teammate and wait.
+    - **Initiators**: Save your dart or drone for the 30-second mark to see where they are actually committing.
 
 ### 3. Playing the Clock
 - They have to make a move, you don't.

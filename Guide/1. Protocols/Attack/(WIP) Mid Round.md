@@ -12,8 +12,8 @@
 1. **The Audible**: Your IGL calls "Cancel" or "Pivot [Site]".
 2. **Immediate Disengagement**: Turn 180 degrees immediately. Don't peek it. Don't try to trade through their util. Just leave.
 3. **The Pivot Pathing**:
-   - **If your Lurker is alive**: The lurker locks down the opposite site or mid. The rest of you run to them.
-   - **If you have no Lurker (5-man hit)**: Do not sprint with knives out. You grouped as 5, so the map is open for defenders to push. Reclear through spawn or mid with your rifles up.
+    - **If your Lurker is alive**: The lurker locks down the opposite site or mid. The rest of you run to them.
+    - **If you have no Lurker (5-man hit)**: Do not sprint with knives out. You grouped as 5, so the map is open for defenders to push. Reclear through spawn or mid with your rifles up.
 
 ---
 

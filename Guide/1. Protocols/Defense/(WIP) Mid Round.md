@@ -22,9 +22,9 @@
 ### Execution Steps
 1. **The Read**: Call out "Fake" or "They cut noise".
 2. **The "Anchor & Float" Response**: 
-   - If you are the main anchor, stay hidden deep on the site.
-   - If you are rotating, stop halfway in CT or Mid and wait.
-   - **Crucial Rule**: Do not fully rotate until you see the bomb.
+    - If you are the main anchor, stay hidden deep on the site.
+    - If you are rotating, stop halfway in CT or Mid and wait.
+    - **Crucial Rule**: Do not fully rotate until you see the bomb.
 
 ---
 
@@ -36,5 +36,5 @@
 1. **The Audible**: The IGL calls for a "Reclear".
 2. **Execution**: Grab a teammate and push a main lane using util.
 3. **Result**: 
-   - If the lane is empty, they are stacking the other site. Rotate and stack it with 4.
-   - If they are there, fall back safely. You got the info, now set up to defend the hit.
+    - If the lane is empty, they are stacking the other site. Rotate and stack it with 4.
+    - If they are there, fall back safely. You got the info, now set up to defend the hit.

@@ -38,3 +38,8 @@ site_dir: '.site'
 # Custom CSS styling
 extra_css:
   - stylesheets/custom.css
+
+# Plugins
+plugins:
+  - search
+  - awesome-pages
